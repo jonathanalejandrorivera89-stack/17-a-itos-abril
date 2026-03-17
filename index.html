@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Abril 🖤</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <audio id="musica" loop>
+        <source src="cuando-me-enamoro.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="book-container">
+        <div class="page active">
+            <div class="content cover">
+                <h1>Abril</h1>
+                <div class="divider">🌹</div>
+                <p>17 Años de Magia</p>
+                <small>Toca el botón para empezar tu regalo</small>
+                <button class="btn-start" onclick="iniciarRegalo()">Abrir Libro 📖</button>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <h2>Nuestra Historia I</h2>
+                <p>Todo comenzó como un destello inesperado entre Colombia y México. Desde el primer mensaje, supe que eras una melodía que mi corazón ya conocía. Cada palabra compartida fue un ladrillo en este puente que hoy nos une.</p>
+                <p class="poem">1. En el jardín de mis días, tú eres la rosa más pura que nunca marchita.</p>
+                <p class="poem">2. Diecisiete inviernos esperé al destino, para que en tu risa encontrara mi fe.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <p class="poem">3. Tus ojos son luceros de un cielo infinito que guían mi barca.</p>
+                <p class="poem">4. Si el amor fuera un código, tú serías mi algoritmo perfecto.</p>
+                <p class="poem">5. No hay distancia que logre apagar este fuego que por ti me alumbra.</p>
+                <p class="poem">6. Eres el verso más dulce que le faltaba a mi alma cansada.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <p class="poem">7. Besarte en letras es mi forma de decirte que te extraño.</p>
+                <p class="poem">8. Abril, nombre de primavera, dueña de mi vida entera.</p>
+                <p class="poem">9. Eres el 'hola' que ilumina mi mañana y el 'adiós' que me quita el sueño.</p>
+                <p class="poem">10. Tus manos son el mapa donde quiero perder mi norte.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <h2>Nuestra Historia II</h2>
+                <p>A pesar de los kilómetros, cada palabra tuya se siente como un abrazo real. Admiro tu fuerza inmensa, tu alegría contagiosa y esa forma tan única que tienes de ver el mundo y hacerlo brillar.</p>
+                <p class="poem">11. Si me enamoro, que sea siempre de tu risa cristalina.</p>
+                <p class="poem">12. Cada latido mío lleva escrito tu nombre en letras de oro.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <p class="poem">13. Eres la estrella más bella del cielo mexicano.</p>
+                <p class="poem">14. Prometo ser el caballero que cuide siempre tu alegría.</p>
+                <p class="poem">15. En la biblioteca de mi alma, tú eres el libro que más leo.</p>
+                <p class="poem">16. Amarte es un arte que practico con cada pensamiento.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <h2>El Futuro</h2>
+                <p>Hoy celebras 17 años, y solo es el comienzo de una historia más grande. Mi deseo es seguir viendo cómo cumples tus sueños, apoyándote en cada paso. Eres mi presente y quiero que seas siempre mi futuro.</p>
+                <p class="poem">17. Tus 17 son el tesoro más grande que la vida me ha dado.</p>
+                <p class="poem">18. Aunque el mundo sea grande, mi lugar favorito es donde estés tú.</p>
+            </div>
+        </div>
+
+        <div class="page">
+            <div class="content">
+                <div class="mega-finish">
+                    <h1>¡FELIZ MEGA CUMPLEAÑOS ABRIL! 🎂</h1>
+                    <div class="flag">🇲🇽❤️🇨🇴</div>
+                    <p class="poem">19. Eres la musa de mis poemas y la dueña de mis desvelos.</p>
+                    <p class="poem">20. Por siempre y para siempre, mi niña hermosa, mi Abril.</p>
+                    <p>Te adoro.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-buttons" id="controles" style="display: none;">
+        <button onclick="cambiarPagina(-1)">Anterior</button>
+        <button onclick="cambiarPagina(1)">Siguiente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
